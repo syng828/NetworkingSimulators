@@ -1,0 +1,40 @@
+====MQTT TRAFFIC PORT 1883===========================================
+it doesnt rlly work for windows seems buggy for me, aside from mqtt seem to work fine
+Filter: mqtt
+or
+Filter: tcp.port == 1883
+
+we should see 
+CONNECT - Device connects to broker
+CONNACK - Broker acknowledges
+SUBSCRIBE - Device subscribes to command topics
+PUBLISH - Device sends telemetry data
+PUBACK - Broker confirms receipt (QoS 1)
+
+====UDP Broadcast Traffic PORT 5005===========================================
+Filter: udp.port == 5005
+or
+Filter: ip.dst == 192.168.1.255
+
+we should see
+Temperature sensor broadcasts
+Humidity sensor broadcasts
+Motion sensor broadcasts
+
+====HTTP/REST API TRAFFIC PORT 8000===========================================
+Filter: http
+or
+Filter: tcp.port == 8000
+
+we should see
+GET /devices
+GET /telemetry
+POST /commands/{device_id}
+
+====TCP CONNECTION EST UP ( THREE WAY HANDSHAKE )===========================================
+Filter: tcp.flags.syn == 1
+
+we should see
+1. SYN      → Device requests connection
+2. SYN-ACK  ← Server acknowledges
+3. ACK      → Device confirms

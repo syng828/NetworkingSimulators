@@ -1,0 +1,206 @@
+<ntttcps computername="RITSUKYE" version="5.40">
+	<parameters>
+		<send_socket_buff>-1</send_socket_buff>
+		<recv_socket_buff>-1</recv_socket_buff>
+		<port>5006</port>
+		<sync_port>False</sync_port>
+		<no_sync>False</no_sync>
+		<wait_timeout_milliseconds>600000</wait_timeout_milliseconds>
+		<async>False</async>
+		<verbose>False</verbose>
+		<wsa>False</wsa>
+		<use_ipv6>False</use_ipv6>
+		<udp>False</udp>
+		<udp_unconnected>False</udp_unconnected>
+		<verify_data>False</verify_data>
+		<wait_all>False</wait_all>
+		<run_time>10000</run_time>
+		<warmup_time>0</warmup_time>
+		<cooldown_time>0</cooldown_time>
+		<dash_n_timeout>10800000</dash_n_timeout>
+		<bind_sender>False</bind_sender>
+		<sender_name></sender_name>
+		<max_active_threads>5</max_active_threads>
+		<udp_uso_size>0</udp_uso_size>
+		<udp_receive_coalescing>0</udp_receive_coalescing>
+		<tp>False</tp>
+		<use_hvsocket_flag>False</use_hvsocket_flag>
+		<no_stdio_buffer>False</no_stdio_buffer>
+		<throughput_Bpms>0</throughput_Bpms>
+		<cpu_burn>0</cpu_burn>
+		<latency_measurement>False</latency_measurement>
+		<use_io_compl_ports>False</use_io_compl_ports>
+		<cpu_from_idle_flag>False</cpu_from_idle_flag>
+		<get_estats>False</get_estats>
+		<qos_flag>False</qos_flag>
+		<jitter_measurement>False</jitter_measurement>
+		<packet_spacing>0</packet_spacing>
+	</parameters>
+	<thread index="0">
+		<realtime metric="s">0.000</realtime>
+		<throughput metric="KB/s">804763.218</throughput>
+		<throughput metric="MB/s">785.902</throughput>
+		<throughput metric="mbps">6592.620</throughput>
+		<throughput metric="Bps">824077534.8</throughput>
+		<avg_bytes_per_compl metric="B">65536.000</avg_bytes_per_compl>
+	</thread>
+	<thread index="1">
+		<realtime metric="s">0.000</realtime>
+		<throughput metric="KB/s">845504.899</throughput>
+		<throughput metric="MB/s">825.688</throughput>
+		<throughput metric="mbps">6926.376</throughput>
+		<throughput metric="Bps">865797016.1</throughput>
+		<avg_bytes_per_compl metric="B">65536.000</avg_bytes_per_compl>
+	</thread>
+	<thread index="2">
+		<realtime metric="s">0.000</realtime>
+		<throughput metric="KB/s">913122.287</throughput>
+		<throughput metric="MB/s">891.721</throughput>
+		<throughput metric="mbps">7480.298</throughput>
+		<throughput metric="Bps">935037221.9</throughput>
+		<avg_bytes_per_compl metric="B">65536.000</avg_bytes_per_compl>
+	</thread>
+	<thread index="3">
+		<realtime metric="s">0.000</realtime>
+		<throughput metric="KB/s">785919.551</throughput>
+		<throughput metric="MB/s">767.500</throughput>
+		<throughput metric="mbps">6438.253</throughput>
+		<throughput metric="Bps">804781620.3</throughput>
+		<avg_bytes_per_compl metric="B">65536.000</avg_bytes_per_compl>
+	</thread>
+	<thread index="4">
+		<realtime metric="s">0.000</realtime>
+		<throughput metric="KB/s">776411.455</throughput>
+		<throughput metric="MB/s">758.214</throughput>
+		<throughput metric="mbps">6360.363</throughput>
+		<throughput metric="Bps">795045329.8</throughput>
+		<avg_bytes_per_compl metric="B">65536.000</avg_bytes_per_compl>
+	</thread>
+	<total_bytes metric="MB">40354.250000</total_bytes>
+	<realtime metric="s">10.015885</realtime>
+	<avg_bytes_per_compl metric="B">65536.000</avg_bytes_per_compl>
+	<threads_avg_bytes_per_compl metric="B">65536.000</threads_avg_bytes_per_compl>
+	<avg_frame_size metric="B">29916.607</avg_frame_size>
+	<throughput metric="MB/s">4029.025</throughput>
+	<throughput metric="mbps">33797.910</throughput>
+	<throughput metric="Bps">4224738722.8</throughput>
+	<total_buffers>645668.000</total_buffers>
+	<throughput metric="buffers/s">64464.397</throughput>
+	<avg_packets_per_interrupt metric="packets/interrupt">3.892</avg_packets_per_interrupt>
+	<interrupts metric="count/sec">36282.764</interrupts>
+	<dpcs metric="count/sec">454.079</dpcs>
+	<avg_packets_per_dpc metric="packets/dpc">310.998</avg_packets_per_dpc>
+	<cycles metric="cycles/byte">1.019</cycles>
+	<packets_sent>1414415</packets_sent>
+	<packets_received>1414420</packets_received>
+	<packets_retransmitted>0</packets_retransmitted>
+	<errors>0</errors>
+	<cpu metric="%">17.297</cpu>
+	<num_processors>8</num_processors>
+	<bufferCount>9223372036854775807</bufferCount>
+	<bufferLen>65536</bufferLen>
+	<io>2</io>
+</ntttcps>
+<ntttcpr computername="RITSUKYE" version="5.40">
+	<parameters>
+		<send_socket_buff>-1</send_socket_buff>
+		<recv_socket_buff>-1</recv_socket_buff>
+		<port>5006</port>
+		<sync_port>False</sync_port>
+		<no_sync>False</no_sync>
+		<wait_timeout_milliseconds>600000</wait_timeout_milliseconds>
+		<async>False</async>
+		<verbose>False</verbose>
+		<wsa>False</wsa>
+		<use_ipv6>False</use_ipv6>
+		<udp>False</udp>
+		<udp_unconnected>False</udp_unconnected>
+		<verify_data>False</verify_data>
+		<wait_all>False</wait_all>
+		<run_time>10000</run_time>
+		<warmup_time>0</warmup_time>
+		<cooldown_time>0</cooldown_time>
+		<dash_n_timeout>10800000</dash_n_timeout>
+		<bind_sender>False</bind_sender>
+		<sender_name></sender_name>
+		<max_active_threads>5</max_active_threads>
+		<udp_uso_size>0</udp_uso_size>
+		<udp_receive_coalescing>0</udp_receive_coalescing>
+		<tp>False</tp>
+		<use_hvsocket_flag>False</use_hvsocket_flag>
+		<no_stdio_buffer>False</no_stdio_buffer>
+		<throughput_Bpms>0</throughput_Bpms>
+		<cpu_burn>0</cpu_burn>
+		<latency_measurement>False</latency_measurement>
+		<use_io_compl_ports>False</use_io_compl_ports>
+		<cpu_from_idle_flag>False</cpu_from_idle_flag>
+		<get_estats>False</get_estats>
+		<qos_flag>False</qos_flag>
+		<jitter_measurement>False</jitter_measurement>
+		<packet_spacing>0</packet_spacing>
+	</parameters>
+	<thread index="0">
+		<realtime metric="s">0.000</realtime>
+		<throughput metric="KB/s">804770.666</throughput>
+		<throughput metric="MB/s">785.909</throughput>
+		<throughput metric="mbps">6592.681</throughput>
+		<throughput metric="Bps">824085161.9</throughput>
+		<avg_bytes_per_compl metric="B">65536.000</avg_bytes_per_compl>
+	</thread>
+	<thread index="1">
+		<realtime metric="s">0.000</realtime>
+		<throughput metric="KB/s">845429.655</throughput>
+		<throughput metric="MB/s">825.615</throughput>
+		<throughput metric="mbps">6925.760</throughput>
+		<throughput metric="Bps">865719966.9</throughput>
+		<avg_bytes_per_compl metric="B">65536.000</avg_bytes_per_compl>
+	</thread>
+	<thread index="2">
+		<realtime metric="s">0.000</realtime>
+		<throughput metric="KB/s">913047.669</throughput>
+		<throughput metric="MB/s">891.648</throughput>
+		<throughput metric="mbps">7479.687</throughput>
+		<throughput metric="Bps">934960813.5</throughput>
+		<avg_bytes_per_compl metric="B">65536.000</avg_bytes_per_compl>
+	</thread>
+	<thread index="3">
+		<realtime metric="s">0.000</realtime>
+		<throughput metric="KB/s">785933.215</throughput>
+		<throughput metric="MB/s">767.513</throughput>
+		<throughput metric="mbps">6438.365</throughput>
+		<throughput metric="Bps">804795612.1</throughput>
+		<avg_bytes_per_compl metric="B">65536.000</avg_bytes_per_compl>
+	</thread>
+	<thread index="4">
+		<realtime metric="s">0.000</realtime>
+		<throughput metric="KB/s">776335.572</throughput>
+		<throughput metric="MB/s">758.140</throughput>
+		<throughput metric="mbps">6359.741</throughput>
+		<throughput metric="Bps">794967625.8</throughput>
+		<avg_bytes_per_compl metric="B">65536.000</avg_bytes_per_compl>
+	</thread>
+	<total_bytes metric="MB">40351.875000</total_bytes>
+	<realtime metric="s">10.015792</realtime>
+	<avg_bytes_per_compl metric="B">65536.000</avg_bytes_per_compl>
+	<threads_avg_bytes_per_compl metric="B">65536.000</threads_avg_bytes_per_compl>
+	<avg_frame_size metric="B">29914.741</avg_frame_size>
+	<throughput metric="MB/s">4028.825</throughput>
+	<throughput metric="mbps">33796.233</throughput>
+	<throughput metric="Bps">4224529180.3</throughput>
+	<total_buffers>645630.000</total_buffers>
+	<throughput metric="buffers/s">64461.200</throughput>
+	<avg_packets_per_interrupt metric="packets/interrupt">3.892</avg_packets_per_interrupt>
+	<interrupts metric="count/sec">36282.701</interrupts>
+	<dpcs metric="count/sec">453.883</dpcs>
+	<avg_packets_per_dpc metric="packets/dpc">311.135</avg_packets_per_dpc>
+	<cycles metric="cycles/byte">1.019</cycles>
+	<packets_sent>1414415</packets_sent>
+	<packets_received>1414420</packets_received>
+	<packets_retransmitted>0</packets_retransmitted>
+	<errors>0</errors>
+	<cpu metric="%">17.297</cpu>
+	<num_processors>8</num_processors>
+	<bufferCount>9223372036854775807</bufferCount>
+	<bufferLen>65536</bufferLen>
+	<io>2</io>
+</ntttcpr>
